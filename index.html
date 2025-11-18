@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Store — Loja Virtual</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <h1 class="brand">E-commerce<span>Store</span></h1>
+
+      <div class="search-wrapper">
+        <input id="searchInput" type="search" placeholder="Buscar produtos, ex: camiseta, fone..." aria-label="Buscar produtos" />
+        <button id="searchClear" title="Limpar busca" aria-label="Limpar busca">✕</button>
+      </div>
+
+      <button id="cartToggle" class="cart-btn" aria-label="Abrir carrinho">
+        🛒 <span id="cartCount">0</span>
+      </button>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="controls">
+      <div class="filters">
+        <label>
+          Ordenar:
+          <select id="sortSelect" aria-label="Ordenar produtos">
+            <option value="default">Padrão</option>
+            <option value="price-asc">Preço: menor → maior</option>
+            <option value="price-desc">Preço: maior → menor</option>
+            <option value="discount-desc">Maior desconto</option>
+          </select>
+        </label>
+      </div>
+      <div id="resultsInfo" class="results-info">Mostrando <span id="resultsCount">0</span> produtos</div>
+    </section>
+
+    <section id="productsGrid" class="products-grid" aria-live="polite">
+
+      <!-- AGORA AS IMAGENS ESTÃO NO HTML -->
+      <article class="card" data-id="p1">
+        <div class="img"><img src="assets/camiseta_básica.webp" alt="Camiseta Básica" loading="lazy" /></div>
+      </article>
+
+      <article class="card" data-id="p2">
+        <div class="img"><img src="assets/fone_de_ouvido_branco_beatsound_bluetooth_bright_20411_1_7d4d5863608a10b71f5e9d755ab11bd0.webp" alt="Fone Bluetooth" loading="lazy" /></div>
+      </article>
+
+      <article class="card" data-id="p3">
+        <div class="img"><img src="assets/mochila_urbana.webp" alt="Mochila Urbana" loading="lazy" /></div>
+      </article>
+
+      <article class="card" data-id="p4">
+        <div class="img"><img src="assets/relógio_inteligente.png" alt="Relógio Smart" loading="lazy" /></div>
+      </article>
+
+      <article class="card" data-id="p5">
+        <div class="img"><img src="assets/caneca-gamer.webp" alt="Caneca Geek" loading="lazy" /></div>
+      </article>
+
+      <article class="card" data-id="p6">
+        <div class="img"><img src="assets/teclado-mecanico-gamer-montech-mkey-tkl-darkness-rgb-black-switch-yellow-ansi-full-hot-swappable_172838.webp" alt="Teclado Mecânico" loading="lazy" /></div>
+      </article>
+
+      <article class="card" data-id="p7">
+        <div class="img"><img src="assets/Bolsa-transversal-bolsa-pratica--12.png" alt="Bolsa Transversal" loading="lazy" /></div>
+      </article>
+
+      <article class="card" data-id="p8">
+        <div class="img"><img src="assets/suporte-para-celular-de-mesa-articulado-iron-holder.webp" alt="Suporte para Celular" loading="lazy" /></div>
+      </article>
+
+    </section>
+  </main>
+
+  <!-- Carrinho -->
+  <aside id="cartSidebar" class="cart-sidebar" aria-hidden="true">
+    <div class="cart-header">
+      <h2>Carrinho</h2>
+      <button id="cartClose" aria-label="Fechar carrinho">✕</button>
+    </div>
+    <ul id="cartList" class="cart-list"></ul>
+
+    <div class="cart-summary">
+      <div class="summary-line">
+        <span>Subtotal</span><span id="subtotal">R$ 0,00</span>
+      </div>
+      <div class="summary-line small">
+        <span>Descontos</span><span id="discounts">− R$ 0,00</span>
+      </div>
+      <div class="summary-line">
+        <span>Frete</span><span id="shipping">R$ 10,00</span>
+      </div>
+      <div class="summary-total">
+        <strong>Total</strong><strong id="total">R$ 0,00</strong>
+      </div>
+
+      <button id="checkoutBtn" class="btn-primary">Finalizar compra (fake)</button>
+    </div>
+  </aside>
+
+  <div id="overlay" class="overlay" hidden></div>
+
+  <script src="js/cart.js" type="module"></script>
+</body>
+</html>
