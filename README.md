@@ -42,4 +42,4 @@ Este projeto é uma **simulação de loja virtual** desenvolvida puramente com *
 * `assets/`: Pasta contendo as imagens dos produtos.
 
 ---
-*Desenvolvido por [Seu Nome ou Usuário do GitHub]*
+*Desenvolvido por [Ítalo-Marqeus]*
